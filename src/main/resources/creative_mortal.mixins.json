@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hoanganh.creativemortal.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "PlayerMixin"
+  ],
+  "client": [
+    "ForgeGuiMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

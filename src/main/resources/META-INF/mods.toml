@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="creative_mortal"
+version="1.0.0"
+displayName="Creative Mortal"
+description="Enables a specialized mode where Creative mode players retain their health bar, take damage, and leverage survival armor/defense mechanics."
+authors="Hoang Anh"
+
+[[dependencies.creative_mortal]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.creative_mortal]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
